@@ -1,0 +1,19 @@
+{
+  "name": "Daily Space",
+  "short_name": "Daily Space",
+  "description": "Your habits, plans and daily progress.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f1",
+  "theme_color": "#009b94",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
